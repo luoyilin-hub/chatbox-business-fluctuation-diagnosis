@@ -17,6 +17,8 @@ Progress is supporting context, not the main conclusion. Do not create a separat
 
 ## Markdown or Feishu report
 
+A Markdown or Feishu deliverable may stay compact when the confirmed analysis depth is basic. For a complete business drilldown, or when the user designates a reference report to match, read `report-quality-contract.md` and satisfy its evidence inventory, coverage matrix, branch-fidelity, and delivery gates. Do not expand the in-chat summary into a document and call it a complete report.
+
 Use a business narrative rather than an analysis checklist. Unless the user requests another structure, use:
 
 1. `结论摘要`
@@ -56,6 +58,10 @@ Within the branch, use this sequence:
 Do not add contribution percentages from overlapping axes. When both an arithmetic view and a product, geography, or client view are useful, show them as separate lenses.
 
 Creating or editing Feishu is a selected deliverable, not a required analysis step. Reuse the same evidence and contracts across local and Feishu versions.
+
+### Full-report fidelity gate
+
+Before creating or updating the document, verify content coverage separately from syntax or platform-format validation. A successful Feishu XML parse proves only that the payload is structurally valid; it does not prove that the report covers the evidence, triggered branches, arithmetic reconciliation, exclusions, limitations, and artifacts required by `report-quality-contract.md`. After creation, fetch or read the delivered document and confirm that those elements survived publication.
 
 ## SQL deliverable
 

@@ -19,9 +19,11 @@ REQUIRED_FILES = [
     "references/attribution-methods.md",
     "references/data-modes.md",
     "references/output-modes.md",
+    "references/report-quality-contract.md",
     "references/maintenance.md",
     "references/cases/lite-quota-upgrade-intent.md",
     "references/cases/daily-multi-branch-drilldown.md",
+    "references/cases/complete-report-fidelity.md",
     "CHANGELOG.md",
 ]
 
@@ -127,7 +129,9 @@ def main() -> None:
     for routed_reference in [
         "references/request-form.md",
         "references/mandatory-drilldown-rules.md",
+        "references/report-quality-contract.md",
         "references/cases/daily-multi-branch-drilldown.md",
+        "references/cases/complete-report-fidelity.md",
     ]:
         if routed_reference not in skill:
             fail(f"SKILL.md does not route to {routed_reference}")
@@ -214,6 +218,41 @@ def main() -> None:
             fail(f"output modes still expose workflow jargon: {forbidden_heading}")
     if "do not create a separate status section" not in output_modes.lower():
         fail("output modes do not keep progress tracking secondary")
+    for fidelity_marker in [
+        "complete business drilldown",
+        "content coverage",
+        "format validation",
+        "in-chat summary",
+    ]:
+        if fidelity_marker.lower() not in output_modes.lower():
+            fail(f"output modes missing complete-report fidelity marker: {fidelity_marker}")
+
+    report_contract = read("references/report-quality-contract.md")
+    for heading in [
+        "Source fidelity",
+        "Coverage matrix before drafting",
+        "Branch fidelity",
+        "Arithmetic reproducibility",
+        "Conditional branch disclosure",
+        "Reference report fidelity",
+        "Delivery gates",
+    ]:
+        if f"## {heading}" not in report_contract:
+            fail(f"report quality contract missing section: {heading}")
+    for invariant in [
+        "evidence inventory",
+        "in-chat summary",
+        "complete result",
+        "routine result",
+        "reconcile",
+        "reference report",
+        "content coverage check",
+        "format validation",
+        "parse passed",
+        "never omit it silently",
+    ]:
+        if invariant.lower() not in report_contract.lower():
+            fail(f"report quality contract missing invariant: {invariant}")
 
     core = read("references/core-framework.md")
     attribution = read("references/attribution-methods.md")
@@ -246,7 +285,22 @@ def main() -> None:
         if invariant.lower() not in multi_branch_case.lower():
             fail(f"multi-branch regression invariant missing: {invariant}")
 
-    print(f"OK: {ROOT.name} v{version} recursive drilldown and reporting invariants are valid")
+    fidelity_case = read("references/cases/complete-report-fidelity.md")
+    for invariant in [
+        "evidence inventory",
+        "in-chat summary",
+        "complete and routine",
+        "separate result-oriented headings",
+        "exactly",
+        "data-immature",
+        "content coverage check",
+        "format validation",
+        "artifacts",
+    ]:
+        if invariant.lower() not in fidelity_case.lower():
+            fail(f"complete-report fidelity regression invariant missing: {invariant}")
+
+    print(f"OK: {ROOT.name} v{version} recursive drilldown and report-fidelity invariants are valid")
 
 
 if __name__ == "__main__":

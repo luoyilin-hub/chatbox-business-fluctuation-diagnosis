@@ -1,5 +1,14 @@
 # Change log
 
+## 1.2.0 — 2026-08-24
+
+- Added a complete-report quality contract for Markdown and Feishu deliverables without imposing a fixed length on basic reports.
+- Required complete reports to be drafted from the evidence inventory and reconciled artifacts instead of repackaging the in-chat summary.
+- Added a coverage matrix for scope, core metrics, reproducible arithmetic attribution, complete and routine views, every material branch, structural checks, conditional branches, limitations, actions, and artifacts.
+- Separated analytical content coverage from platform-format validation and required a post-publication readback of delivered documents.
+- Added reference-report fidelity guidance, exact exclusion handling, and a qualitative regression case for complete report preservation.
+- Extended automated validation for report-quality routing, fidelity invariants, new case coverage, and version consistency.
+
 ## 1.1.0 — 2026-08-20
 
 - Required the complete option-bearing intake to appear first, be re-rendered after changes, and receive explicit confirmation before execution.

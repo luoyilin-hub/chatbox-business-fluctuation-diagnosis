@@ -41,6 +41,8 @@ Read [references/data-modes.md](references/data-modes.md) only for the selected 
 
 Read [references/output-modes.md](references/output-modes.md) only for selected deliverables. Do not treat Feishu, Markdown, SQL files, or a dashboard as mandatory unless requested.
 
+When the selected deliverable is Markdown or Feishu and the confirmed depth is a complete business drilldown, also read [references/report-quality-contract.md](references/report-quality-contract.md). Read it as well when the user designates a reference report whose completeness or structure should be matched. Build the full report from the evidence inventory and reconciled artifacts rather than repackaging the in-chat summary, and pass the content-coverage gate separately from format validation.
+
 ## Conditional model investigations
 
 Default to all-model call and unified-point distributions when model usage is relevant. Run a DeepSeek, V4, or other named-model branch only when:
@@ -56,6 +58,8 @@ Never promote a model-specific historical case into the default daily path. Pre-
 Cases illustrate decisions and reusable paths; they are not universal rules. For a quota-pack-to-upgrade question with an explicit V4 hypothesis, read [references/cases/lite-quota-upgrade-intent.md](references/cases/lite-quota-upgrade-intent.md).
 
 For regression behavior covering upgrade decline, quota-pack decline, payment-routing shifts, and registration-payment funnel decline, use [references/cases/daily-multi-branch-drilldown.md](references/cases/daily-multi-branch-drilldown.md). It tests recursive threshold behavior and business-readable reporting; it is not a mandatory daily branch list.
+
+For regression behavior covering fidelity between a complete drilldown and its Markdown or Feishu report, use [references/cases/complete-report-fidelity.md](references/cases/complete-report-fidelity.md). It tests evidence-source fidelity, branch coverage, exact exclusions, and separate content and format checks; it does not impose a fixed report length.
 
 ## Maintenance mode
 
