@@ -1,5 +1,9 @@
 # Change log
 
+## 1.3.1 — 2026-11-30
+
+- Refer to the current C11–C32 cost indicator codes.
+
 ## 1.3.0 — 2026-11-30
 
 - Route model-call cost and margin investigations through coverage, compatible denominators, and order attribution.
