@@ -1,5 +1,10 @@
 # Change log
 
+## 1.3.0 — 2026-11-30
+
+- Route model-call cost and margin investigations through coverage, compatible denominators, and order attribution.
+- Preserve historical recovery coverage and separate arithmetic scenarios from causal effects.
+
 ## 1.2.0 — 2026-08-24
 
 - Added a complete-report quality contract for Markdown and Feishu deliverables without imposing a fixed length on basic reports.

@@ -21,6 +21,7 @@ REQUIRED_FILES = [
     "references/output-modes.md",
     "references/report-quality-contract.md",
     "references/maintenance.md",
+    "references/model-call-cost.md",
     "references/cases/lite-quota-upgrade-intent.md",
     "references/cases/daily-multi-branch-drilldown.md",
     "references/cases/complete-report-fidelity.md",

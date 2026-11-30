@@ -1,5 +1,5 @@
 [skill]
-version = "1.2.0"
+version = "1.3.0"
 display_name = "Chatbox 业务波动诊断"
 
 [defaults]

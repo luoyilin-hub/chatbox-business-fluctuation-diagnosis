@@ -43,6 +43,10 @@ Read [references/output-modes.md](references/output-modes.md) only for selected 
 
 When the selected deliverable is Markdown or Feishu and the confirmed depth is a complete business drilldown, also read [references/report-quality-contract.md](references/report-quality-contract.md). Read it as well when the user designates a reference report whose completeness or structure should be matched. Build the full report from the evidence inventory and reconciled artifacts rather than repackaging the in-chat summary, and pass the content-coverage gate separately from format validation.
 
+## Model call cost
+
+For cost, pricing coverage, or cost-linked margin investigations, read [model-call cost](references/model-call-cost.md) before applying the core workflow.
+
 ## Conditional model investigations
 
 Default to all-model call and unified-point distributions when model usage is relevant. Run a DeepSeek, V4, or other named-model branch only when:
